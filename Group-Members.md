@@ -1,6 +1,6 @@
 Nicolas Smith
 
-David Pevahouse
+David Pevahouse (Pass-Fail)
 
 Matthew Schwarz
 
